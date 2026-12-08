@@ -1,4 +1,5 @@
-# Using-Wireshark---analyzing-web-browser-artifacts-email-header-analysis
+# Ex 10 Using Wireshark analyzing web browser artifacts email header analysis
+## Akash G 212224100004
 ## AIM:
 To use Wireshark to analyze web browser activities and inspect email headers from captured network traffic.
 ## Architecture Diagram:
